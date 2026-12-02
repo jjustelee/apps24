@@ -1,0 +1,2 @@
+# Authorized sellers for the apps24 apps (AdMob).
+google.com, pub-6241537261482252, DIRECT, f08c47fec0942fa0
