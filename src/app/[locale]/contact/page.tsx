@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { LEGAL_TEXTS } from "@/features/tools/legal";
 import { getCommonText } from "@/features/tools/copy";
-import { buildLocaleAlternates } from "@/lib/seo";
+import { buildPageMetadata } from "@/lib/seo";
 import { isLocale, type Locale } from "@/lib/site";
 import Link from "next/link";
 
@@ -19,11 +19,7 @@ export async function generateMetadata({
   const validLocale = locale as Locale;
   const legal = LEGAL_TEXTS[validLocale] || LEGAL_TEXTS.en;
 
-  return {
-    alternates: buildLocaleAlternates(validLocale, "/contact"),
-    title: legal.contact.title,
-    description: legal.contact.intro,
-  };
+  return buildPageMetadata(validLocale, "/contact", legal.contact.title, legal.contact.intro);
 }
 
 export default async function ContactPage({ params }: { params: Promise<{ locale: string }> }) {

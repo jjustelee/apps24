@@ -270,7 +270,7 @@ export default {
         ]
       },
       ruler: {
-        title: "Régua Online",
+        title: "Régua online em centímetros e polegadas",
         description: "Meça distâncias na tela com calibração.",
         seo: "Meça pequenos objetos na tela com calibração por cartão e alinhamento do ponto zero.",
         longDescription: "A régua online permite medir pequenos objetos diretamente na tela. Calibre com um objeto padrão, como um cartão de crédito, defina o ponto zero e alterne entre centímetros e polegadas para medições rápidas.",
@@ -410,8 +410,8 @@ export default {
         relatedTools: "Ferramenta relacionada: Gerador de Código de Barras"
       },
       barcodegenerator: {
-        title: "Gerador de Código de Barras",
-        description: "Crie códigos de barras para produtos, etiquetas e inventário.",
+        title: "Gerador de código de barras EAN-13 e Code 128",
+        description: "Digite um código de produto ou de estoque, confira a prévia do código de barras e baixe a imagem em PNG.",
         seo: "Crie códigos de barras para produtos, etiquetas e inventário instantaneamente.",
         longDescription: "O Gerador de Código de Barras ajuda você a criar códigos de barras para produtos, etiquetas, inventário, embalagens e rastreamento interno. É útil para pequenas empresas, armazéns, escritórios, escolas e qualquer pessoa que precise de geração rápida de códigos de barras online.",
         usageContext: "Códigos de barras são amplamente usados em varejo, controle de inventário, remessa, rastreamento de ativos e rotulagem de documentos. Eles facilitam a identificação rápida de itens e reduzem erros de entrada manual. Escolher o formato correto garante compatibilidade com scanners e fluxos de trabalho.",

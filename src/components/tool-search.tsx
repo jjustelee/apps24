@@ -132,7 +132,7 @@ export function ToolSearch({ locale, tools, children }: ToolSearchProps) {
       {normalizedQuery ? (
         <section className="tool-search-results" aria-live="polite">
           <div className="tool-search-results-header">
-            <h3>{copy.results}</h3>
+            <h2>{copy.results}</h2>
             <span>{results.length}</span>
           </div>
 

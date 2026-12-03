@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import bwipjs from "bwip-js/node";
 import { notFound } from "next/navigation";
 import { ToolShell } from "@/components/tool-shell";
-import { buildLocaleAlternates } from "@/lib/seo";
+import { buildPageMetadata } from "@/lib/seo";
 import { getStaticToolParams, getToolBySlug } from "@/features/tools/registry";
 import { getToolText, getCommonText } from "@/features/tools/copy";
 import { toolRenderers } from "@/features/tools/implementations";
@@ -39,17 +39,8 @@ export async function generateMetadata({
   const text = await getToolText(locale as Locale, tool);
 
   return {
-    alternates: buildLocaleAlternates(locale as Locale, `/${slug}`, tool.locales),
-    title: text.title,
-    description: text.description,
+    ...buildPageMetadata(locale, `/${slug}`, text.title, text.description, tool.locales),
     keywords: tool.keywords,
-    openGraph: {
-      title: text.title,
-      description: text.description,
-      siteName: "Apps24",
-      url: getLocalizedUrl(locale as Locale, `/${slug}`),
-      type: "website",
-    },
   };
 }
 

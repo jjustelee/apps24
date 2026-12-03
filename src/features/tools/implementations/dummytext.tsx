@@ -191,7 +191,7 @@ export function DummyTextTool({ commonText: common }: ToolRendererProps) {
 
       <div className="tool-output" aria-live="polite">
         <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "1rem", alignItems: "center" }}>
-          <h3 style={{ margin: 0 }}>{common.generatedText}</h3>
+          <h2 style={{ margin: 0, fontSize: "1.17em" }}>{common.generatedText}</h2>
           <button 
             className="tool-button secondary" 
             style={{ padding: "8px 16px", fontSize: "0.95rem" }}

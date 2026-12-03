@@ -51,7 +51,7 @@ export const REVIEW_UI: Record<Locale, ReviewUi> = {
     "jsonValid": "JSON valide",
     "jsonInvalid": "JSON invalide",
     "jsonHint": "La validation vérifie la syntaxe JSON, pas les champs obligatoires ni un schéma. Corrigez l’erreur indiquée, puis relancez la validation.",
-    "rulerAdjust": "Ajuster à la carte",
+    "rulerAdjust": "Étalonner la règle avec une carte",
     "rulerMatch": "Posez une carte de paiement standard sur le contour. Ajustez la largeur jusqu’à aligner les deux bords, puis confirmez. Aucune photo ni donnée de carte n’est nécessaire. Si la carte entière ne tient pas, tournez le téléphone en paysage ou utilisez un écran plus grand.",
     "rulerStatus": "Étalonnage confirmé",
     "rulerUncalibrated": "Étalonnage nécessaire",

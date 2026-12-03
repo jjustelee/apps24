@@ -1,4 +1,5 @@
-import { LOCALES, type Locale, getLocalizedUrl } from "@/lib/site";
+import type { Metadata } from "next";
+import { LOCALES, SITE_NAME, type Locale, getLocalizedUrl } from "@/lib/site";
 
 export function buildLocaleAlternates(locale: Locale, path = "", locales: readonly Locale[] = LOCALES) {
   const availableLocales = locales.length ? locales : [locale];
@@ -15,6 +16,29 @@ export function buildLocaleAlternates(locale: Locale, path = "", locales: readon
         availableLocales.map((candidate) => [candidate, getLocalizedUrl(candidate, path)]),
       ),
       "x-default": getLocalizedUrl(defaultLocale, path),
+    },
+  };
+}
+
+export function buildPageMetadata(
+  locale: Locale,
+  path: string,
+  title: string,
+  description: string,
+  locales: readonly Locale[] = LOCALES,
+): Metadata {
+  const alternates = buildLocaleAlternates(locale, path, locales);
+  return {
+    title,
+    description,
+    alternates,
+    openGraph: {
+      title,
+      description,
+      url: alternates.canonical,
+      siteName: SITE_NAME,
+      type: "website",
+      images: [{ url: "/icon.png", width: 512, height: 512, alt: SITE_NAME }],
     },
   };
 }

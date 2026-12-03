@@ -165,9 +165,9 @@ export function PercentageCalculatorTool({ locale, toolText, commonText: common,
         {/* Left: Input Panel */}
         <div className="flex flex-col gap-6 sm:gap-10 bg-[var(--panel-glass)] border border-[var(--panel-border)] rounded-[32px] sm:rounded-[40px] p-5 sm:p-10 lg:p-12 shadow-2xl relative overflow-hidden min-w-0 w-full">
           <div className="flex flex-col gap-2">
-            <h3 className="text-xl sm:text-3xl font-black text-[#2D336B] dark:text-white">
+            <h2 className="text-xl sm:text-3xl font-black text-[#2D336B] dark:text-white">
               {ui.inputs}
-            </h3>
+            </h2>
             <p className="text-xs sm:text-sm font-medium text-[var(--text-soft)] opacity-70">
               {activeMode.desc}
             </p>

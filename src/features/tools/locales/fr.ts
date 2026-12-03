@@ -270,7 +270,7 @@ export default {
         ]
       },
       ruler: {
-        title: "Règle en ligne",
+        title: "Règle en ligne en cm et en pouces",
         description: "Mesurez les distances à l'écran avec étalonnage par carte de crédit.",
         seo: "Mesurez de petits objets à l'écran grâce à l'étalonnage par carte de crédit et au point zéro.",
         longDescription: "La règle en ligne vous permet de mesurer de petits objets directement à l'écran. Étalonnez-la avec un objet standard comme une carte de crédit, placez le point zéro, puis basculez entre centimètres et pouces pour des mesures rapides.",
@@ -410,8 +410,8 @@ export default {
         relatedTools: "Outil associé : Générateur de code-barres"
       },
       barcodegenerator: {
-        title: "Générateur de code-barres",
-        description: "Créez des codes-barres pour les produits, étiquettes et inventaires.",
+        title: "Générateur de codes-barres EAN-13 et Code 128",
+        description: "Saisissez un numéro de produit ou un identifiant de stock, vérifiez l’aperçu du code-barres et téléchargez-le en PNG.",
         seo: "Créez instantanément des codes-barres pour les produits, les étiquettes et l'inventaire.",
         longDescription: "Le générateur de code-barres vous aide à créer des codes-barres pour les produits, les étiquettes, l'inventaire, les emballages et le suivi interne. Il est utile pour les petites entreprises, les entrepôts, les bureaux et toute personne ayant besoin d'une génération rapide de codes-barres en ligne.",
         usageContext: "Les codes-barres sont largement utilisés dans le commerce de détail, le contrôle des stocks, l'expédition et l'étiquetage de documents. Ils permettent d'identifier les articles rapidement et de réduire les erreurs de saisie manuelle. Choisir le bon format garantit la compatibilité avec les scanners.",

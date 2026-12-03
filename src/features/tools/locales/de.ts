@@ -269,7 +269,7 @@ export default {
         ]
       },
       ruler: {
-        title: "Online-Lineal",
+        title: "Online-Lineal in Zentimetern und Zoll",
         description: "Messen Sie Bildschirmabstände mit Kalibrierung.",
         seo: "Messen Sie kleine Objekte auf dem Bildschirm mit Kartenkalibrierung und Nullpunkt-Ausrichtung.",
         longDescription: "Das Online-Lineal ermöglicht es Ihnen, kleine Objekte direkt auf dem Bildschirm zu messen. Kalibrieren Sie es mit einem Standardobjekt wie einer Kreditkarte, setzen Sie den Nullpunkt und wechseln Sie zwischen Zentimetern und Zoll für schnelle Messungen.",
@@ -409,8 +409,8 @@ export default {
         relatedTools: "Verwandtes Tool: Barcode-Generator"
       },
       barcodegenerator: {
-        title: "Barcode-Generator",
-        description: "Erstellen Sie Barcodes für Produkte, Etiketten und Inventar.",
+        title: "Barcode-Generator für EAN-13 und Code 128",
+        description: "Geben Sie eine Produkt- oder Inventarnummer ein, prüfen Sie die Vorschau des Barcodes und laden Sie ihn als PNG herunter.",
         seo: "Erstellen Sie sofort Barcodes für Produkte, Etiketten und Inventar.",
         longDescription: "Der Barcode-Generator hilft Ihnen dabei, Barcodes für Produkte, Etiketten, Inventar, Verpackungen und interne Verfolgung zu erstellen. Er ist nützlich für kleine Unternehmen, Lager, Büros, Schulen und alle, die schnelle Online-Barcode-Erstellung benötigen.",
         usageContext: "Barcodes werden im Einzelhandel, in der Bestandskontrolle, im Versand, im Asset-Tracking und in der Dokumentenbeschriftung weit verbreitet eingesetzt. Sie erleichtern die schnelle Identifizierung von Artikeln und reduzieren manuelle Eingabefehler. Die Wahl des richtigen Formats gewährleistet die Kompatibilität mit Scannern und Arbeitsabläufen.",

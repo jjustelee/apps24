@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CategoryHubPage } from "@/components/category-hub-page";
 import { getCategoryGroups } from "@/features/tools/categories";
-import { buildLocaleAlternates } from "@/lib/seo";
+import { buildPageMetadata } from "@/lib/seo";
 import { isLocale, type Locale } from "@/lib/site";
 
 const categorySlug = "write-text-tools";
@@ -24,11 +24,7 @@ export async function generateMetadata({
     return {};
   }
 
-  return {
-    alternates: buildLocaleAlternates(locale as Locale, `/${categorySlug}`),
-    title: localizedGroup.title,
-    description: localizedGroup.description,
-  };
+  return buildPageMetadata(locale, `/${categorySlug}`, localizedGroup.title, localizedGroup.description);
 }
 
 export default async function Page({

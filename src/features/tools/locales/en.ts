@@ -272,7 +272,7 @@ export default {
         ]
       },
       ruler: {
-        title: "Online Ruler",
+        title: "Online Ruler in Centimeters and Inches",
         description: "Measure screen distances with zero-point placement, credit-card calibration, and cm/inch toggles.",
         seo: "Measure small objects on your screen with credit-card calibration and zero-point alignment.",
         longDescription: "Online Ruler helps you measure small objects directly on your screen. Calibrate it with a standard object like a credit card, align the zero point, and switch between centimeters and inches for quick on-screen measurements.",
@@ -412,8 +412,8 @@ export default {
         relatedTools: "Related Tool: Barcode Generator"
       },
       barcodegenerator: {
-        title: "Barcode Generator",
-        description: "Create barcodes for products, labels, and inventory.",
+        title: "Barcode Generator for EAN-13 and Code 128",
+        description: "Enter a retail product number or inventory ID, preview the barcode, and download it as a PNG. Choose EAN-13, Code 128, or another supported format.",
         seo: "Create barcodes for products, labels, inventory, shipping, and internal tracking with selectable barcode formats and downloadable output.",
         longDescription: "Barcode Generator helps you create barcodes for products, labels, inventory, packaging, and internal tracking. It is useful for small businesses, warehouses, offices, schools, and anyone who needs quick barcode generation online. You can enter your value, choose a barcode type, and download the generated barcode image.",
         usageContext: "Barcodes are widely used in retail, inventory control, shipping, asset tracking, and document labeling. They make it easier to identify items quickly and reduce manual entry errors. Choosing the correct format helps ensure compatibility with scanners and workflows.",

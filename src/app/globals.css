@@ -418,7 +418,7 @@ a {
   gap: 1rem;
 }
 
-.tool-search-results-header h3 {
+.tool-search-results-header h2 {
   margin: 0;
   font-size: 1.25rem;
 }
@@ -458,7 +458,7 @@ a {
   gap: 1.25rem;
 }
 
-.home-featured-header h3,
+.home-featured-header h2,
 .home-info-panel h3,
 .home-policy-panel h3 {
   margin: 0 0 0.5rem;
@@ -524,7 +524,7 @@ a {
   gap: 0.9rem;
 }
 
-.home-featured-card h4 {
+.home-featured-card h3 {
   margin: 0 0 0.4rem;
   font-size: 1rem;
   color: var(--text);
@@ -631,7 +631,7 @@ a {
   margin-bottom: 1.25rem;
 }
 
-.home-category-section-header h3 {
+.home-category-section-header h2 {
   margin: 0 0 0.5rem;
   font-size: 1.4rem;
 }
@@ -1097,6 +1097,7 @@ a {
 
 .sidebar-title {
   font-size: 0.85rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--muted);
@@ -2403,7 +2404,7 @@ a {
 .guide-links { margin-block: 2.5rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: 20px; min-width: 0; }
 .guide-link-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1rem; }
 .guide-link-grid > a { display: block; padding: 1rem; background: var(--surface-soft); border-radius: 14px; }
-.guide-link-grid h3 { font-size: 1.1rem; line-height: 1.5; margin: 0 0 0.5rem; }
+.guide-link-grid h2, .guide-link-grid h3 { font-size: 1.1rem; line-height: 1.5; margin: 0 0 0.5rem; }
 .guide-link-grid p { font-size: 0.9rem; margin: 0; line-height: 1.7; }
 .guide-media { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; }
 .guide-media figure { margin: 0; padding: 0.75rem; min-width: 0; border: 1px solid var(--line); border-radius: 14px; }

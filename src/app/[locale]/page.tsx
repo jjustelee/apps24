@@ -5,7 +5,7 @@ import { CategoryNav } from "@/components/category-nav";
 import { ToolCard } from "@/components/tool-card";
 import { ToolSearch } from "@/components/tool-search";
 import { getCategoryCopy, getCategoryGroups } from "@/features/tools/categories";
-import { buildLocaleAlternates } from "@/lib/seo";
+import { buildPageMetadata } from "@/lib/seo";
 import { getToolText, getCommonText } from "@/features/tools/copy";
 import { isLocale, type Locale } from "@/lib/site";
 import { GuideLinks } from "@/components/guide-links";
@@ -51,11 +51,12 @@ export async function generateMetadata({
 
   const commonText = await getCommonText(locale as Locale);
 
-  return {
-    alternates: buildLocaleAlternates(locale),
-    title: commonText.homeTitle || "Web Utility Suite",
-    description: commonText.homeSubtitle || "A browser-based collection of tools for text editing, image handling, QR code generation, barcode generation, JSON validation, unit conversion, and other everyday web tasks.",
-  };
+  return buildPageMetadata(
+    locale,
+    "",
+    commonText.homeTitle || "Web Utility Suite",
+    commonText.homeSubtitle || "A browser-based collection of tools for text editing, image handling, QR code generation, barcode generation, JSON validation, unit conversion, and other everyday web tasks.",
+  );
 }
 
 export default async function LocaleHome({ params }: LocaleHomeProps) {
@@ -122,7 +123,7 @@ export default async function LocaleHome({ params }: LocaleHomeProps) {
           <section className="home-featured-tools">
             <div className="home-featured-header">
               <div>
-                <h3>{reviewCopy.featuredTitle}</h3>
+                <h2>{reviewCopy.featuredTitle}</h2>
                 <p>{reviewCopy.featuredDescription}</p>
               </div>
             </div>
@@ -140,7 +141,7 @@ export default async function LocaleHome({ params }: LocaleHomeProps) {
                       {tool.icon}
                     </span>
                     <div>
-                      <h4>{text.title}</h4>
+                      <h3>{text.title}</h3>
                       <p>{text.description}</p>
                     </div>
                   </div>
@@ -168,7 +169,7 @@ export default async function LocaleHome({ params }: LocaleHomeProps) {
               <section key={group.id} id={group.slug} className="home-category-section">
                 <div className="home-category-section-header">
                   <div>
-                    <h3>{group.title}</h3>
+                    <h2>{group.title}</h2>
                     <p>{group.description}</p>
                   </div>
                   <Link href={group.href} className="category-view-link">

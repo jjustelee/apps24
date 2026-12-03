@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteShell } from "@/components/site-shell";
-import { buildLocaleAlternates } from "@/lib/seo";
 import { LOCALES, isLocale, type Locale } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -24,19 +23,12 @@ export async function generateMetadata({
   );
 
   return {
-    alternates: buildLocaleAlternates(locale),
     title: {
       template: "%s | Apps24",
       default: commonText.homeTitle || "Apps24 - Fast Multilingual Tools",
     },
     description: commonText.homeSubtitle || "Simple multilingual utilities for quick tasks.",
     keywords: ["online tools", "utilities", "free tools", "web apps"],
-    openGraph: {
-      title: commonText.homeTitle || "Apps24",
-      description: commonText.homeSubtitle,
-      siteName: "Apps24",
-      images: [{ url: "/icon.png", width: 512, height: 512, alt: "Apps24 logo" }],
-    },
   };
 }
 

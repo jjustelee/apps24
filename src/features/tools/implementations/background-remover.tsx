@@ -534,10 +534,10 @@ export function BackgroundRemoverTool({ locale, commonText: common, toolData }: 
       >
         <div className="mb-4 flex items-center justify-between gap-3">
           <div>
-            <p className="text-xs font-black uppercase tracking-[0.25em] text-[var(--muted)]">{previewTitle}</p>
-            <h3 className="mt-1 text-lg font-extrabold text-[var(--text)]">
+            {!isWorking && <p className="text-xs font-black uppercase tracking-[0.25em] text-[var(--muted)]">{previewTitle}</p>}
+            <h2 className="mt-1 text-lg font-extrabold text-[var(--text)]">
               {hasResult ? ui.ready : isWorking ? previewTitle : originalFile ? ui.originalPreview : common.uploadImage}
-            </h3>
+            </h2>
             <p className="mt-1 text-sm text-[var(--muted)]">
               {originalFile
                 ? `${formatFileSize(originalFile.size)} · ${originalDimensions.width} × ${originalDimensions.height}px`

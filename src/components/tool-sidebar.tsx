@@ -57,8 +57,8 @@ export async function ToolSidebar({ locale, activeSlug, currentTitle }: ToolSide
 
   return (
     <>
-      <aside className="tool-sidebar tool-sidebar-desktop">
-        <h3 className="sidebar-title">{common.allTools}</h3>
+      <aside className="tool-sidebar tool-sidebar-desktop" aria-label={common.allTools}>
+        <p className="sidebar-title">{common.allTools}</p>
         <div className="sidebar-group-list">
           {orderedGroups.map(renderGroup)}
         </div>

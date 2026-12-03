@@ -270,7 +270,7 @@ export default {
         ]
       },
       ruler: {
-        title: "Regla en Línea",
+        title: "Regla en línea en centímetros y pulgadas",
         description: "Mida distancias en pantalla con calibración.",
         seo: "Mida objetos pequeños en pantalla con calibración por tarjeta y alineación del punto cero.",
         longDescription: "La regla en línea le permite medir objetos pequeños directamente en la pantalla. Calibre con un objeto estándar, como una tarjeta de crédito, defina el punto cero y alterne entre centímetros y pulgadas para obtener medidas rápidas.",
@@ -410,8 +410,8 @@ export default {
         relatedTools: "Herramienta relacionada: Generador de Códigos de Barras"
       },
       barcodegenerator: {
-        title: "Generador de Códigos de Barras",
-        description: "Cree códigos de barras para productos, etiquetas e inventario.",
+        title: "Generador de códigos de barras EAN-13 y Code 128",
+        description: "Introduzca un código de producto o inventario, compruebe la vista previa del código de barras y descárguelo en PNG.",
         seo: "Cree códigos de barras para productos, etiquetas e inventario al instante.",
         longDescription: "El Generador de Códigos de Barras le ayuda a crear códigos de barras para productos, etiquetas, inventario, embalajes y seguimiento interno. Es útil para pequeñas empresas, almacenes, oficinas, escuelas y cualquier persona que necesite generación rápida de códigos de barras en línea.",
         usageContext: "Los códigos de barras se utilizan ampliamente en el comercio minorista, el control de inventario, el envío, el seguimiento de activos y el etiquetado de documentos. Facilitan la identificación rápida de artículos y reducen los errores de entrada manual. Elegir el formato correcto garantiza la compatibilidad con los lectores y los flujos de trabajo.",

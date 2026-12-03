@@ -27,7 +27,7 @@ const REFERENCES: Record<ReviewedToolId, Record<string, string>> = {
 export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedContent>> = {
   "en": {
     "ruler": {
-      "description": "Measure small objects on screen after matching the ruler to a physical card. Screen measurements are approximate and require calibration.",
+      "description": "Measure small objects on your screen in centimeters or inches. Match the ruler to a physical card first for an approximate reading.",
       "longDescription": "A CSS centimeter is not necessarily a physical centimeter on your monitor. Apps24 converts a reference card’s on-screen width into a scale: pixels per centimeter = card width in CSS pixels ÷ 8.56. The reference is an 85.60 × 53.98 mm card; a differently sized card will produce incorrect measurements.",
       "usageContext": "Use this for a quick estimate of a small object when a physical ruler is unavailable. Do not use it for manufacturing tolerances, medical measurements or other precision-critical decisions.",
       "examples": [
@@ -134,7 +134,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "ko": {
     "ruler": {
-      "description": "실물 카드에 맞춰 보정한 뒤 화면에서 작은 물체의 길이를 추정하세요. 화면 측정에는 오차가 있으므로 먼저 보정이 필요합니다.",
+      "description": "실물 카드로 보정한 뒤 작은 물체의 길이를 센티미터 또는 인치로 추정하세요. 화면 측정에는 오차가 있습니다.",
       "longDescription": "화면의 CSS 1cm가 실제 1cm와 일치하는 것은 아닙니다. Apps24는 기준 카드의 화면 너비를 8.56으로 나눠 1cm당 픽셀 수를 계산합니다. 기준은 85.60 × 53.98mm 크기의 카드이며, 다른 크기의 카드를 사용하면 측정값이 틀려집니다.",
       "usageContext": "실물 자가 없을 때 작은 물체의 대략적인 크기를 확인하는 용도입니다. 제작 공차, 의료 측정 등 정밀도가 중요한 판단에는 사용하지 마세요.",
       "examples": [
@@ -241,7 +241,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "fr": {
     "ruler": {
-      "description": "Estimez la longueur de petits objets à l’écran après calibration avec une carte physique. Une mesure à l’écran reste approximative.",
+      "description": "Estimez la longueur d’un petit objet en centimètres ou en pouces sur votre écran. Étalonnez d’abord la règle avec une carte de 85,60 mm de large.",
       "longDescription": "Un centimètre CSS ne correspond pas forcément à un centimètre réel. L’échelle est calculée en divisant la largeur affichée de la carte, en pixels CSS, par 8,56. La référence est une carte de 85,60 × 53,98 mm ; une carte d’une autre taille fausse la mesure.",
       "usageContext": "Pour une estimation rapide sans règle physique, pas pour des tolérances de fabrication, des mesures médicales ou une décision exigeant de la précision.",
       "examples": [
@@ -348,7 +348,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "de": {
     "ruler": {
-      "description": "Schätzen Sie kleine Längen am Bildschirm nach einem Abgleich mit einer echten Karte. Bildschirmmessungen benötigen eine Kalibrierung und bleiben näherungsweise.",
+      "description": "Gleichen Sie das Lineal mit einer echten Karte ab. Messen Sie kleine Gegenstände am Bildschirm näherungsweise in Zentimetern oder Zoll.",
       "longDescription": "Ein CSS-Zentimeter ist nicht unbedingt ein realer Zentimeter. Der Maßstab ergibt sich aus der Kartenbreite in CSS-Pixeln geteilt durch 8,56. Als Referenz dient eine Karte mit 85,60 × 53,98 mm; andere Kartengrößen führen zu falschen Messungen.",
       "usageContext": "Für eine schnelle Schätzung ohne echtes Lineal, nicht für Fertigungstoleranzen, medizinische Messungen oder andere präzisionskritische Entscheidungen.",
       "examples": [
@@ -455,7 +455,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "es": {
     "ruler": {
-      "description": "Estima longitudes pequeñas en pantalla tras calibrar con una tarjeta física. Las medidas en pantalla son aproximadas.",
+      "description": "Calibre la regla con una tarjeta física y estime la longitud de objetos pequeños en la pantalla, en centímetros o pulgadas.",
       "longDescription": "Un centímetro CSS no equivale necesariamente a uno físico. La escala se obtiene dividiendo el ancho de la tarjeta en píxeles CSS entre 8,56. La referencia es una tarjeta de 85,60 × 53,98 mm; otro tamaño dará medidas incorrectas.",
       "usageContext": "Para una estimación rápida cuando no tienes una regla física, no para fabricación, mediciones médicas u otras decisiones que exijan precisión.",
       "examples": [
@@ -562,7 +562,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "pt": {
     "ruler": {
-      "description": "Estime pequenos comprimentos na tela após calibrar com um cartão físico. Medições na tela são aproximadas.",
+      "description": "Calibre a régua com um cartão físico e estime o comprimento de objetos pequenos na tela, em centímetros ou polegadas.",
       "longDescription": "Um centímetro CSS não corresponde necessariamente a um centímetro real. A escala é a largura do cartão em pixels CSS dividida por 8,56. A referência é um cartão de 85,60 × 53,98 mm; outro tamanho gera medidas incorretas.",
       "usageContext": "Para estimativas rápidas sem régua física, não para tolerâncias de fabricação, medições médicas ou decisões que exigem precisão.",
       "examples": [
@@ -669,7 +669,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "ja": {
     "ruler": {
-      "description": "実物のカードに合わせて校正し、画面上で小さな物の長さを推定します。画面での測定は概算です。",
+      "description": "実物のカードに合わせて目盛りを調整し、画面上で小さな物の長さをセンチメートルまたはインチで測れます。測定値は目安です。",
       "longDescription": "CSSの1cmが実際の1cmとは限りません。カードの画面上の幅をCSSピクセルで測り、8.56で割って1cm当たりのピクセル数を求めます。基準は85.60 × 53.98mmのカードです。違うサイズのカードでは測定がずれます。",
       "usageContext": "実物の定規がないときの目安に使えます。製造公差、医療上の測定など、精度が重要な判断には使わないでください。",
       "examples": [
@@ -776,7 +776,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "zh": {
     "ruler": {
-      "description": "先用实体卡片校准，再估测屏幕上小物体的长度。屏幕测量仅供参考。",
+      "description": "先用实体卡片校准刻度，再在屏幕上以厘米或英寸估测小物体的长度。测量结果仅供参考。",
       "longDescription": "CSS 中的 1cm 不一定等于实际的 1cm。工具将卡片在屏幕上的 CSS 像素宽度除以 8.56，得到每厘米的像素数。参考卡片尺寸为 85.60 × 53.98mm，其他尺寸的卡片会导致测量错误。",
       "usageContext": "适合没有实体尺子时快速估测，不适用于制造公差、医疗测量或其他要求精密的判断。",
       "examples": [
@@ -883,7 +883,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "zh-TW": {
     "ruler": {
-      "description": "先用實體卡片校準，再估測螢幕上小物體的長度。螢幕測量僅供參考。",
+      "description": "先用實體卡片校準刻度，再在螢幕上以公分或英吋估測小物的長度。測量結果僅供參考。",
       "longDescription": "CSS 的 1cm 不一定等於實際的 1cm。工具將卡片在螢幕上的 CSS 像素寬度除以 8.56，得到每公分的像素數。參考卡片尺寸為 85.60 × 53.98mm；其他尺寸會導致測量錯誤。",
       "usageContext": "適合沒有實體尺時快速估測，不適用於製造公差、醫療測量或其他要求精密的判斷。",
       "examples": [
@@ -990,7 +990,7 @@ export const REVIEWED_CONTENT: Record<Locale, Record<ReviewedToolId, ReviewedCon
   },
   "ar": {
     "ruler": {
-      "description": "قدّر أطوال الأجسام الصغيرة على الشاشة بعد المعايرة ببطاقة فعلية. القياسات على الشاشة تقريبية.",
+      "description": "عاير المسطرة ببطاقة فعلية، ثم قدّر طول الأشياء الصغيرة على الشاشة بالسنتيمتر أو البوصة.",
       "longDescription": "السنتيمتر في CSS لا يساوي بالضرورة سنتيمترًا حقيقيًا. يُحسب المقياس بقسمة عرض البطاقة ببكسلات CSS على 8.56. المرجع بطاقة بمقاس 85.60 × 53.98 مم؛ استخدام بطاقة بمقاس آخر يؤدي إلى قياس غير صحيح.",
       "usageContext": "لتقدير سريع عند غياب مسطرة فعلية، وليس لتفاوتات التصنيع أو القياسات الطبية أو القرارات التي تتطلب دقة عالية.",
       "examples": [

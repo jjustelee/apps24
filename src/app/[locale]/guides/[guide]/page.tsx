@@ -3,8 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { GUIDES, GUIDE_UI, getGuide } from "@/features/guides/content";
+import { getToolText } from "@/features/tools/copy";
+import { getToolBySlug } from "@/features/tools/registry";
 import { isLocale, LOCALES } from "@/lib/site";
-import { buildLocaleAlternates } from "@/lib/seo";
+import { buildPageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string; guide: string }> };
 export function generateStaticParams() { return LOCALES.flatMap(locale => GUIDES.map(guide => ({ locale, guide: guide.slug }))); }
@@ -12,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, guide: slug } = await params;
   const guide = getGuide(slug);
   if (!isLocale(locale) || !guide) return {};
-  return { title: guide.copy[locale].title, description: guide.copy[locale].intro, alternates: buildLocaleAlternates(locale, `/guides/${slug}`) };
+  return buildPageMetadata(locale, `/guides/${slug}`, guide.copy[locale].title, guide.copy[locale].intro);
 }
 export default async function GuidePage({ params }: Props) {
   const { locale, guide: slug } = await params;
@@ -20,6 +22,8 @@ export default async function GuidePage({ params }: Props) {
   if (!isLocale(locale) || !guide) notFound();
   const copy = GUIDE_UI[locale];
   const article = guide.copy[locale];
+  const tool = getToolBySlug(guide.toolSlug, locale);
+  const toolTitle = tool ? (await getToolText(locale, tool)).title : copy.tool;
   return <article className="guide-page">
     <nav><Link href={`/${locale}/guides`}>{copy.title}</Link></nav>
     <header><h1>{article.title}</h1><p>{article.intro}</p></header>
@@ -34,7 +38,7 @@ export default async function GuidePage({ params }: Props) {
       </a></figure>;
     })}</div>}
     <section><h2>{copy.interpretation}</h2><p>{article.interpretation}</p></section>
-    <section><h2>{copy.action}</h2><p>{article.action}</p><Link className="tool-button" href={`/${locale}/${guide.toolSlug}`}>{copy.tool}</Link></section>
+    <section><h2>{copy.action}</h2><p>{article.action}</p><Link className="tool-button" href={`/${locale}/${guide.toolSlug}`}>{toolTitle}</Link></section>
     <section><h2>{copy.limit}</h2><p>{article.limit}</p>
       {guide.slug === "png-quality-and-file-size" && <a href="/guides/png-fixture.js" download>png-fixture.js</a>}
       {guide.reproduction && <a href={guide.reproduction} download>{guide.reproduction.split("/").pop()}</a>}
